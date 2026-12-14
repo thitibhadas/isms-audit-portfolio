@@ -35,4 +35,4 @@ See [baseline-check-results.md](07-audit-report/baseline-check-results.md) — g
 ISO 27001/27002:2022 · NIST CSF 2.0 · risk assessment (L×I) · IS audit (CISA) · DRP/BCP · PDPA · security baselines
 
 ## Author
-TODO: your name · MSMIS, Thammasat University · LinkedIn link
+**Thitibhada Sukitkanaporn** · MSMIS student, Thammasat Business School · [LinkedIn](https://www.linkedin.com/in/thitibhada)
