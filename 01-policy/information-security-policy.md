@@ -1,7 +1,5 @@
 # Information Security Policy (P1.0) — SiamFresh Market (fictional)
 
-> 🇹🇭 Thai version: [information-security-policy-th.md](information-security-policy-th.md)
-
 | Item | Value |
 |---|---|
 | Document ID | P1.0 |

@@ -1,6 +1,15 @@
-# Security Baseline (SBL01) — SiamFresh Market
+# Security Baseline (SBL01) — SiamFresh Market (fictional)
 
-Every requirement must be measurable so an auditor can test it. Check values against current sources before publishing.
+| Item | Value |
+|---|---|
+| Document ID | SBL01 |
+| Version | 1.0 |
+| Owner | CISO (content), IT Infrastructure Manager (implementation) |
+| Parent policy | [P1.0 Information Security Policy](../01-policy/information-security-policy.md) |
+| Applies to | All production servers, cloud workloads, network devices and laptops |
+| Review | Every year, or when a referenced standard changes |
+
+The policy says *what* must be protected; this baseline says *how systems must be configured*. Every requirement is measurable so an auditor can test it, and BL-01 to BL-06 are tested automatically by [`tools/baseline_check.py`](../tools/baseline_check.py). Values are as of December 2026.
 
 | ID | Area | Requirement | Reference | How to verify |
 |---|---|---|---|---|
@@ -14,6 +23,9 @@ Every requirement must be measurable so an auditor can test it. Check values aga
 | BL-08 | Backup | Daily backup, one copy offline/immutable, restore test quarterly | 27002 8.13 | Restore test record |
 | BL-09 | Wireless | WPA3 (or WPA2-AES) + 802.1X; guest Wi-Fi separated | 27002 8.20 | Wi-Fi config review |
 | BL-10 | Endpoint | EDR on all laptops and servers; disk encryption on laptops | 27002 8.1, 8.7 | EDR console |
+
+## Exceptions
+A system that cannot meet a requirement needs an approved exception under section 6 of P1.0: a compensating control, CISO approval and an expiry date (maximum 6 months).
 
 ## Changes from the original sample template
 - Removed 90-day password expiry (NIST SP 800-63B-4 no longer recommends it).

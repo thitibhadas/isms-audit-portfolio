@@ -1,16 +1,42 @@
-# Risk Methodology
+# Risk Methodology — SiamFresh Market (fictional)
 
-Risk level = Likelihood (1–5) × Impact (1–5), based on ISO 31000:2018 and ISO/IEC 27005.
+Based on ISO 31000:2018, ISO/IEC 27005:2022 and the ISACA risk concepts (appetite, tolerance, capacity).
 
-| Score | Level | Action |
+## 1. Process
+1. **Identify** assets, threats and vulnerabilities, and write each risk as a scenario.
+2. **Analyse** likelihood and impact on a 1–5 scale. Risk score = Likelihood × Impact.
+3. **Evaluate** the score against risk appetite and tolerance.
+4. **Treat** each risk: Mitigate, Transfer (e.g. cyber insurance), Avoid, or Accept.
+5. **Monitor and report** in the risk register; every risk has an owner. The CISO reports to the Audit & Risk Committee every quarter.
+
+## 2. Likelihood scale
+| Score | Level | Meaning |
 |---|---|---|
-| 15–25 | High | Treat within 30 days; report to management |
-| 8–14 | Medium | Treat within 90 days |
-| 1–7 | Low | Accept or monitor |
+| 1 | Rare | Less than once in 5 years |
+| 2 | Unlikely | Once in 2–5 years |
+| 3 | Possible | About once a year |
+| 4 | Likely | Several times a year |
+| 5 | Almost certain | Monthly or more |
 
-Risk appetite: SiamFresh accepts Low risks. Medium risks are tolerated only with a treatment plan and owner (tolerance). High risks need immediate treatment.
+## 3. Impact scale
+| Score | Level | Financial | Customers and data | Service |
+|---|---|---|---|---|
+| 1 | Negligible | < 100,000 THB | No personal data affected | < 1 hour downtime |
+| 2 | Minor | 0.1–1 MTHB | < 100 records | 1–4 hours |
+| 3 | Moderate | 1–5 MTHB | 100–1,000 records | 4–24 hours |
+| 4 | Major | 5–10 MTHB | 1,000–10,000 records; PDPC notification | 1–3 days |
+| 5 | Severe | > 10 MTHB | > 10,000 records; media coverage | > 3 days |
 
-Treatment options: Mitigate, Transfer (e.g. cyber insurance), Avoid, Accept.
+## 4. Risk levels, appetite and tolerance
+| Score | Level | ISACA zone | Required action | Who can accept |
+|---|---|---|---|---|
+| 1–7 | Low | Acceptable (within appetite) | Accept or monitor | System owner |
+| 8–14 | Medium | Unacceptable but within tolerance | Treatment plan within 90 days | CIO / CISO |
+| 15–25 | High | Really unacceptable (beyond tolerance) | Treat within 30 days; report to the Committee | CEO only |
 
-Likelihood: 1 rare (<1 in 5 years) · 2 unlikely · 3 possible (once a year) · 4 likely · 5 almost certain (monthly)
-Impact: 1 negligible · 2 minor · 3 moderate (service down < 1 day, < 1 MTHB) · 4 major · 5 severe (PDPA breach of many customers, > 10 MTHB)
+**Risk appetite:** SiamFresh accepts Low risks.
+**Risk tolerance:** Medium risks are tolerated for a limited time only, with an owner and a dated treatment plan.
+**Risk capacity:** a single loss above 30 MTHB (about 5% of yearly revenue) would threaten the business, so no risk with a possible loss of that size may be accepted.
+
+## 5. Inherent and residual risk
+Scores in the register are **inherent** risk with existing controls. After new controls are implemented, the owner re-scores the risk to record **residual** risk. Residual High risks need CEO acceptance; remaining exposure may be transferred through cyber insurance.

@@ -1,6 +1,5 @@
 # Company Profile — SiamFresh Market Co., Ltd. (fictional)
 
-> 🇹🇭 Thai version: [company-profile-th.md](company-profile-th.md)
 > Disclaimer: SiamFresh Market is a fictional company created for learning purposes.
 
 ## 1. Business
