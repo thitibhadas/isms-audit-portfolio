@@ -34,5 +34,8 @@ See [baseline-check-results.md](07-audit-report/baseline-check-results.md) — g
 ## Skills demonstrated
 ISO 27001/27002:2022 · NIST CSF 2.0 · risk assessment (L×I) · IS audit (CISA) · DRP/BCP · PDPA · security baselines
 
+## How this was built
+I designed the scenario and scope, and reviewed and edited all documents. Drafting was assisted by an AI tool (Claude); all standards references were checked against ISO, NIST and Thai legal sources as of December 2026.
+
 ## Author
-**Thitibhada Sukitkanaporn** · MSMIS student, Thammasat Business School · [LinkedIn](https://www.linkedin.com/in/thitibhada)
+**Thitibhada Sukitkanaporn** · MSMIS student, Thammasat Business School · [LinkedIn](https://www.linkedin.com/in/thitibhada/)
