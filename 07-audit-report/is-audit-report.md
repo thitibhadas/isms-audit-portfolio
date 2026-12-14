@@ -4,7 +4,7 @@
 |---|---|
 | Report no. | IA-2027-01 |
 | Audit period | 1 Jul – 31 Dec 2026 (fieldwork January 2027) |
-| Auditor | TODO: your name (independent IS auditor, fictional engagement) |
+| Auditor | Auditor | Thitibhada Sukitkanaporn (independent IS auditor, fictional engagement) |
 | Audit type | IS audit of IT general controls (ITGC) |
 | Distribution | CEO, Audit & Risk Committee, CIO, CISO |
 | Criteria | P1.0 Information Security Policy, SBL01 Security Baseline, ISO/IEC 27002:2022, PDPA, Computer Crime Act |
