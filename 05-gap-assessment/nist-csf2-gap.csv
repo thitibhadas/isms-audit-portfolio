@@ -1,0 +1,10 @@
+Function,Category,Current tier (1-4),Target tier (1-4),Gap,Evidence / observation,Action to close gap,Priority
+GV Govern,GV.PO Policy,1,3,2,Policy is a draft and not approved,Approve P1.0 and communicate to all staff,High
+GV Govern,GV.SC Supply chain risk,1,3,2,No security clauses in vendor contract,Add security and right-to-audit clauses,High
+ID Identify,ID.AM Asset management,2,3,1,Asset list in spreadsheet but incomplete,TODO,Medium
+ID Identify,ID.RA Risk assessment,1,3,2,No risk register before this project,Adopt risk methodology,High
+PR Protect,PR.AA Identity and access,2,4,2,No MFA for admins,TODO,High
+PR Protect,PR.DS Data security,2,3,1,TODO,TODO,Medium
+DE Detect,DE.CM Continuous monitoring,1,3,2,Logs not centralised,TODO,High
+RS Respond,RS.MA Incident management,1,3,2,No IR plan,TODO,High
+RC Recover,RC.RP Recovery plan execution,1,3,2,No restore tests,TODO,Medium

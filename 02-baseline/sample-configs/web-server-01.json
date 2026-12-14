@@ -1,0 +1,10 @@
+{
+  "hostname": "web-server-01",
+  "environment": "production",
+  "password_policy": {"min_length": 8, "max_length": 64, "mfa_enabled": false, "max_age_days": 90, "blocklist_check": false},
+  "admin_mfa": {"admins_total": 10, "admins_with_mfa": 3},
+  "tls": {"enabled_versions": ["TLS1.0", "TLS1.2", "TLS1.3"]},
+  "certificate": {"not_before": "2026-03-01", "not_after": "2027-03-15", "auto_renew": false},
+  "patching": {"critical_missing_older_than_days": 21, "high_missing_older_than_days": 10},
+  "logging": {"retention_days": 30, "central_log": true}
+}

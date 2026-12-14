@@ -1,0 +1,10 @@
+{
+  "hostname": "erp-server-01",
+  "environment": "production",
+  "password_policy": {"min_length": 15, "max_length": 128, "mfa_enabled": true, "max_age_days": 0, "blocklist_check": true},
+  "admin_mfa": {"admins_total": 4, "admins_with_mfa": 4},
+  "tls": {"enabled_versions": ["TLS1.2", "TLS1.3"]},
+  "certificate": {"not_before": "2026-09-01", "not_after": "2027-03-01", "auto_renew": true},
+  "patching": {"critical_missing_older_than_days": 0, "high_missing_older_than_days": 12},
+  "logging": {"retention_days": 120, "central_log": true}
+}

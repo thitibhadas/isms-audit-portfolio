@@ -1,0 +1,6 @@
+ID,Asset,Threat,Vulnerability,Likelihood,Impact,Risk,Existing control,New control,ISO27002_2022,Layer,Owner,Treatment
+R01,Customer database,SQL injection on web shop,No input validation in search API,4,5,20,WAF basic rules,Parameterised queries; secure coding review,8.28,App,Application Manager,Mitigate
+R02,Admin accounts,Phishing / credential theft,No MFA for admin,4,5,20,Awareness email once a year,MFA for all admins; phishing simulation,8.5; 6.3,OS,CISO,Mitigate
+R03,ERP and file server,Ransomware,Backups online only,3,5,15,Daily backup to NAS,Offline/immutable backup; quarterly restore test,8.13,DC,IT Infra Manager,Mitigate
+R04,Web shop,Unapproved change by vendor,No change approval for vendor,3,4,12,Vendor contract,Change request with CAB approval; vendor access via PAM,8.32; 5.22,DC,Application Manager,Mitigate
+R05,Customer personal data,Late PDPA breach notice,No incident response plan,2,5,10,None,Incident response plan with 72-hour PDPC notice,5.24; 5.34,Law,CISO,Mitigate
