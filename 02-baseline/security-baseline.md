@@ -23,6 +23,7 @@ The policy says *what* must be protected; this baseline says *how systems must b
 | BL-08 | Backup | Daily backup, one copy offline/immutable, restore test quarterly | 27002 8.13 | Restore test record |
 | BL-09 | Wireless | WPA3 (or WPA2-AES) + 802.1X; guest Wi-Fi separated | 27002 8.20 | Wi-Fi config review |
 | BL-10 | Endpoint | EDR on all laptops and servers; disk encryption on laptops | 27002 8.1, 8.7 | EDR console |
+| BL-11 | Payment pages | Card entry uses the gateway-hosted page; every script on checkout pages is inventoried, justified, allowed by CSP and checked by SRI; tamper detection at least weekly | 27002 8.26, 8.28; PCI DSS v4.0.1 req. 6.4.3 and 11.6.1 | Review script inventory and CSP header; check tamper-alert records |
 
 ## Exceptions
 A system that cannot meet a requirement needs an approved exception under section 6 of P1.0: a compensating control, CISO approval and an expiry date (maximum 6 months).
