@@ -2,35 +2,94 @@
 
 | Item | Value |
 |---|---|
-| Audit period | TODO |
-| Auditor | TODO (your name) |
-| Audit type | IS audit (ITGC) |
-| Criteria | P1.0 Information Security Policy, SBL01 Baseline, ISO 27002:2022 |
+| Report no. | IA-2027-01 |
+| Audit period | 1 Jul – 31 Dec 2026 (fieldwork January 2027) |
+| Auditor | TODO: your name (independent IS auditor, fictional engagement) |
+| Audit type | IS audit of IT general controls (ITGC) |
+| Distribution | CEO, Audit & Risk Committee, CIO, CISO |
+| Criteria | P1.0 Information Security Policy, SBL01 Security Baseline, ISO/IEC 27002:2022, PDPA, Computer Crime Act |
 
 ## 1. Executive summary
-TODO: 3–5 sentences. Overall rating, number of findings by severity, most important recommendation.
+Overall rating: **Needs improvement.** SiamFresh has started its ISMS, but key IT general controls are not yet operating. We raised **7 findings: 4 High, 3 Medium.** The most urgent issues are missing MFA on administrator accounts, late patching, vendor changes made without approval, and backups that have never been restore-tested. These link directly to the highest risks in the risk register (R02, R09, R04, R03). Automated baseline testing showed **6 of 12 checks passed (50%)**: the ERP server passed all checks, and the web server failed all six.
 
 ## 2. Objective and scope
-Objective: assess whether ITGCs over access, change management, backup and operations are designed and operating effectively.
-Scope: web shop, ERP, customer database; period TODO.
+**Objective:** give the Audit & Risk Committee independent assurance on whether ITGCs over access, change management, operations, backup and logging are designed and operating effectively.
+**In scope:** web shop and mobile API (cloud), customer database, ERP, Active Directory.
+**Out of scope:** payment gateway (third party), physical security of the warehouse.
 
 ## 3. Methodology
-Risk-based approach (CISA Domain 1): planning → fieldwork (inquiry, observation, inspection, re-performance) → reporting → follow-up. Sampling: attribute sampling for compliance tests.
+Risk-based approach (ISACA ITAF, CISA Domain 1): planning → fieldwork → reporting → follow-up.
+- **Techniques:** inquiry, inspection of records, observation, re-performance, and automated testing with [`tools/baseline_check.py`](../tools/baseline_check.py) (results: [baseline-check-results.md](baseline-check-results.md)).
+- **Sampling:** attribute sampling for compliance tests (e.g. 25 of 112 production changes, 20 of 31 leavers, 10 of 14 admin accounts).
+- **Severity:** High = control missing for a High risk or a legal requirement; Medium = control partly working; Low = improvement opportunity.
 
 ## 4. Findings
 
-### Finding 1 — Administrator accounts without MFA (High)
-- **Criteria:** BL-02 requires MFA for all admin accounts (ISO 27002 8.5).
-- **Condition:** 7 of 10 sampled admin accounts had no MFA.
-- **Cause:** MFA rollout covered only cloud console.
-- **Effect:** Stolen passwords give full system access; risk R02 (score 20).
-- **Recommendation:** Enforce MFA for all admin accounts within 30 days.
-- **Management response:** TODO · Owner · Due date
+### F1 — Administrator accounts without MFA (High)
+- **Criteria:** P1.0 §4.2 and SBL01 BL-02 require MFA for all privileged accounts (ISO 27002 8.5).
+- **Condition:** 7 of 10 sampled administrator accounts had no MFA (web-server-01 baseline check: 3 of 10 with MFA).
+- **Cause:** MFA was rolled out only for the cloud console; on-premises admin accounts were not included.
+- **Effect:** a stolen password gives full control of servers and customer data (risk R02, score 20).
+- **Recommendation:** enforce MFA for all administrator and email accounts within 30 days; block login without MFA.
+- **Management response:** Agreed. Owner: IT Infrastructure Manager. Due: 28 Feb 2027.
 
-### Finding 2 — TODO
-(Use the same five parts.)
+### F2 — Critical patches applied late (High)
+- **Criteria:** SBL01 BL-05: critical patches within 14 days (ISO 27002 8.8).
+- **Condition:** web-server-01 had a missing critical patch released 21 days earlier.
+- **Cause:** no patch SLA or vulnerability scanning; patching depends on monthly Windows Update.
+- **Effect:** known vulnerabilities can be exploited (risk R09, score 16).
+- **Recommendation:** adopt the patch SLA, run monthly vulnerability scans, and report overdue patches to the CISO.
+- **Management response:** Agreed. Owner: IT Infrastructure Manager. Due: 31 Mar 2027.
 
-## 5. Follow-up
-| Finding | Owner | Due | Status |
-|---|---|---|---|
-| 1 | IT Infra Manager | TODO | Open |
+### F3 — Vendor changes made without approval (High)
+- **Criteria:** P1.0 §4.4 and §4.5: all production changes need a change request and CAB approval; vendor access only in approved windows (ISO 27002 8.32, 5.22).
+- **Condition:** 9 of 25 sampled production changes to the web shop (36%) were made by vendor WebCo with no change request. WebCo has a permanent admin account.
+- **Cause:** the vendor contract has no change-management clause, and no one reviews vendor activity.
+- **Effect:** untested or malicious changes could cause outages or data leaks (risk R04).
+- **Recommendation:** disable WebCo's permanent account, grant access through PAM per approved change, and add change-management and right-to-audit clauses to the contract.
+- **Management response:** Agreed. Owner: Application Manager. Due: 31 Mar 2027.
+
+### F4 — Backups never restore-tested (High)
+- **Criteria:** P1.0 §4.7 and SBL01 BL-08: quarterly restore tests and an immutable copy (ISO 27002 8.13).
+- **Condition:** no restore test record exists for the audit period; all backups are on an online NAS reachable from the domain.
+- **Cause:** backup responsibility was not assigned and the DRP was only approved recently.
+- **Effect:** ransomware could encrypt backups too, and recovery may fail (risk R03, score 15).
+- **Recommendation:** create an immutable off-site copy and perform and record a restore test every quarter.
+- **Management response:** Agreed. Owner: IT Infrastructure Manager. Due: 31 Mar 2027.
+
+### F5 — Log retention below legal minimum (Medium)
+- **Criteria:** SBL01 BL-06 and P1.0 §4.6: keep logs at least 90 days and send them to the central log (Computer Crime Act; ISO 27002 8.15).
+- **Condition:** web-server-01 keeps logs for 30 days only.
+- **Cause:** default log settings were never changed.
+- **Effect:** incidents cannot be investigated and the company may not meet traffic-data retention duties (risk R12).
+- **Recommendation:** set retention to at least 90 days and forward logs to the SIEM.
+- **Management response:** Agreed. Owner: CISO. Due: 28 Feb 2027.
+
+### F6 — Weak TLS and long certificate validity (Medium)
+- **Criteria:** SBL01 BL-03 and BL-04: TLS 1.2/1.3 only; certificates valid for 200 days or less with auto-renewal (ISO 27002 8.24).
+- **Condition:** web-server-01 accepts TLS 1.0; its certificate is valid for 379 days with no auto-renewal.
+- **Cause:** server built from an old template.
+- **Effect:** weaker encryption for customer sessions; risk of outage when the certificate expires.
+- **Recommendation:** disable TLS 1.0/1.1 and enable automatic certificate renewal.
+- **Management response:** Agreed. Owner: IT Infrastructure Manager. Due: 28 Feb 2027.
+
+### F7 — Leaver access not removed on time (Medium)
+- **Criteria:** P1.0 §4.2: access of leavers removed within 24 hours (ISO 27002 5.18).
+- **Condition:** 4 of 20 sampled leavers (20%) still had active accounts 3 to 15 days after leaving.
+- **Cause:** HR informs IT by email, and requests are sometimes missed.
+- **Effect:** former staff could access systems (risk R10).
+- **Recommendation:** automatic HR-to-IT leaver workflow and a monthly reconciliation of active accounts against the HR list.
+- **Management response:** Agreed. Owner: HR Manager with IT Infrastructure Manager. Due: 30 Apr 2027.
+
+## 5. Follow-up plan
+| Finding | Severity | Owner | Due | Status |
+|---|---|---|---|---|
+| F1 Admin MFA | High | IT Infrastructure Manager | 28 Feb 2027 | Open |
+| F2 Patching | High | IT Infrastructure Manager | 31 Mar 2027 | Open |
+| F3 Vendor changes | High | Application Manager | 31 Mar 2027 | Open |
+| F4 Restore tests | High | IT Infrastructure Manager | 31 Mar 2027 | Open |
+| F5 Log retention | Medium | CISO | 28 Feb 2027 | Open |
+| F6 TLS and certificate | Medium | IT Infrastructure Manager | 28 Feb 2027 | Open |
+| F7 Leaver access | Medium | HR Manager | 30 Apr 2027 | Open |
+
+The auditor will re-test each finding after its due date and report closure to the Audit & Risk Committee.
