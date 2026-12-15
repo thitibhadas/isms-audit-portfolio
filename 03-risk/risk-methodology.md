@@ -38,5 +38,8 @@ Based on ISO 31000:2018, ISO/IEC 27005:2022 and the ISACA risk concepts (appetit
 **Risk tolerance:** Medium risks are tolerated for a limited time only, with an owner and a dated treatment plan.
 **Risk capacity:** a single loss above 30 MTHB (about 5% of yearly revenue) would threaten the business, so no risk with a possible loss of that size may be accepted.
 
-## 5. Inherent and residual risk
+## 5. Evidence and revisions
+Scores are reviewed at least every quarter and whenever new evidence appears. Every change is recorded with its reason and sources in [scoring-rationale.md](scoring-rationale.md).
+
+## 6. Inherent and residual risk
 Scores in the register are **inherent** risk with existing controls. After new controls are implemented, the owner re-scores the risk to record **residual** risk. Residual High risks need CEO acceptance; remaining exposure may be transferred through cyber insurance.

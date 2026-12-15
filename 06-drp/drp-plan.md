@@ -70,4 +70,4 @@ MTD = maximum tolerable downtime; RTO = recovery time objective (must be shorter
 | Full interruption | Switch production to warm site | Only after parallel tests succeed, with CEO approval |
 
 ## 8. Residual risk
-Single on-premises server room risk (R13) is accepted because the warm site covers it. Remaining financial impact of a long outage is transferred through cyber insurance.
+Climate-related risk to the single on-premises server room (R13, Medium) is reduced by temperature and water-leak monitoring and by moving critical workloads to the cloud warm site. Remaining financial impact of a long outage is transferred through cyber insurance.
