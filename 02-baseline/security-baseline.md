@@ -9,7 +9,7 @@
 | Applies to | All production servers, cloud workloads, network devices and laptops |
 | Review | Every year, or when a referenced standard changes |
 
-The policy says *what* must be protected; this baseline says *how systems must be configured*. Every requirement is measurable so an auditor can test it, and BL-01 to BL-06 are tested automatically by [`tools/baseline_check.py`](../tools/baseline_check.py). Values are as of December 2026.
+The policy says *what* must be protected; this baseline says *how systems must be configured*. Every requirement is measurable so an auditor can test it, and BL-01 to BL-07 are tested automatically by [`tools/baseline_check.py`](../tools/baseline_check.py). Values are as of December 2026.
 
 | ID | Area | Requirement | Reference | How to verify |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ The policy says *what* must be protected; this baseline says *how systems must b
 | BL-04 | Certificates | Public TLS certificate validity ≤ 200 days (CA/B Forum, from 15 Mar 2026); auto-renew | 27002 8.24 | Check certificate dates |
 | BL-05 | Patching | Critical patches within 14 days, high within 30 days | 27002 8.8 | Vulnerability scan report |
 | BL-06 | Logging | Security logs kept ≥ 90 days (Computer Crime Act traffic data) and sent to central log | 27002 8.15 | Check SIEM retention |
-| BL-07 | Services | Disable unused services and default accounts | 27002 8.9 | Config review |
+| BL-07 | Services | Disable unused services and default accounts | 27002 8.9 | Automated (`baseline_check.py`) |
 | BL-08 | Backup | Daily backup, one copy offline/immutable, restore test quarterly | 27002 8.13 | Restore test record |
 | BL-09 | Wireless | WPA3 (or WPA2-AES) + 802.1X; guest Wi-Fi separated | 27002 8.20 | Wi-Fi config review |
 | BL-10 | Endpoint | EDR on all laptops and servers; disk encryption on laptops | 27002 8.1, 8.7 | EDR console |

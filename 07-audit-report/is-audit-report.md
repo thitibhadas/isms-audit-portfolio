@@ -10,7 +10,7 @@
 | Criteria | P1.0 Information Security Policy, SBL01 Security Baseline, ISO/IEC 27002:2022, PDPA, Computer Crime Act |
 
 ## 1. Executive summary
-Overall rating: **Needs improvement.** SiamFresh has started its ISMS, but key IT general controls are not yet operating. We raised **7 findings: 4 High, 3 Medium.** The most urgent issues are missing MFA on administrator accounts, late patching, vendor changes made without approval, and backups that have never been restore-tested. These link directly to the highest risks in the risk register (R02, R09, R04, R03). Automated baseline testing showed **6 of 12 checks passed (50%)**: the ERP server passed all checks, and the web server failed all six.
+Overall rating: **Needs improvement.** SiamFresh has started its ISMS, but key IT general controls are not yet operating. We raised **7 findings: 4 High, 3 Medium.** The most urgent issues are missing MFA on administrator accounts, late patching, vendor changes made without approval, and backups that have never been restore-tested. These link directly to the highest risks in the risk register (R02, R09, R04, R03). Automated baseline testing showed **7 of 14 checks passed (50%)**: the ERP server passed all checks, and the web server failed all seven, including unapproved Telnet and FTP services left running (BL-07).
 
 ## 2. Objective and scope
 **Objective:** give the Audit & Risk Committee independent assurance on whether ITGCs over access, change management, operations, backup and logging are designed and operating effectively.
