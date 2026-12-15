@@ -2,7 +2,7 @@
 
 A small, end-to-end Information Security Management System (ISMS) and IS audit for a **fictional** Thai online grocery retailer, built to practise ISO/IEC 27001:2022, ISO/IEC 27002:2022, NIST CSF 2.0, the CISA job practice (Domains 1–5) and Thailand's PDPA.
 
-> Disclaimer: SiamFresh Market is not a real company. All data, IPs and names are made up for learning purposes.
+> Disclaimer: SiamFresh Market is not a real company. All data, IPs and names are made up for learning purposes. Audit evidence samples ([07-audit-report/evidence](07-audit-report/evidence/README.md)) are synthetic: I created them to match the scenario, and they are not records from any real organisation.
 
 ## Scenario
 SiamFresh sells groceries online to ~200,000 customers in Bangkok. It runs a web shop (cloud), an ERP for orders and stock, and a customer database containing personal data. A vendor maintains the web shop. Management wants an ISMS and an independent IS audit before expanding.
@@ -35,7 +35,7 @@ See [baseline-check-results.md](07-audit-report/baseline-check-results.md) — g
 ISO 27001/27002:2022 · NIST CSF 2.0 · risk assessment (L×I) · IS audit (CISA job practice; not CISA-certified) · DRP/BCP · PDPA · security baselines
 
 ## How this was built
-I designed the scenario and scope, and reviewed and edited all documents. Drafting was assisted by an AI tool (Claude); standards and legal references were checked against ISO, NIST and Thai legal sources as of December 2026, using AI-assisted research that I reviewed.
+I designed the scenario and scope, and reviewed and edited all documents. Drafting was assisted by an AI tool (Claude). The market and incident statistics in [scoring-rationale.md](03-risk/scoring-rationale.md) were re-checked against their cited web pages on 15 December 2026. Standard clause numbers and Thai legal references are as of December 2026; check them against the official texts before using them in a real engagement.
 
 ## Author
-**Thitibhada Sukitkanaporn** · MSMIS student, Thammasat Business School · [LinkedIn](https://www.linkedin.com/in/thitibhada/)
+**Thitibhada Sukitkanaporn** · MSc in Management Information Systems (MSMIS), Thammasat Business School (studies completed, graduation pending) · [LinkedIn](https://www.linkedin.com/in/thitibhada/)
