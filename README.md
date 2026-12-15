@@ -38,4 +38,4 @@ ISO 27001/27002:2022 · NIST CSF 2.0 · risk assessment (L×I) · IS audit (CISA
 I designed the scenario and scope, and reviewed and edited all documents. Drafting was assisted by an AI tool (Claude). The market and incident statistics in [scoring-rationale.md](03-risk/scoring-rationale.md) were re-checked against their cited web pages on 15 December 2026. Standard clause numbers and Thai legal references are as of December 2026; check them against the official texts before using them in a real engagement.
 
 ## Author
-**Thitibhada Sukitkanaporn** · MSc in Management Information Systems (MSMIS), Thammasat Business School (studies completed, graduation pending) · [LinkedIn](https://www.linkedin.com/in/thitibhada/)
+**Thitibhada Sukitkanaporn** · MSc in Digital Technology for Business Management (MSMIS), Thammasat Business School (studies completed, awaiting official conferral) · [LinkedIn](https://www.linkedin.com/in/thitibhada/)
