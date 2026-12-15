@@ -5,7 +5,7 @@
 | Document ID | P1.0 |
 | Version | 1.0 |
 | Owner | CISO |
-| Approved by | CEO, on behalf of the Board (fictional approval date: 15 Jan 2027) |
+| Approved by | CEO, on behalf of the Board (fictional approval date: 31 Mar 2026) |
 | Classification | Internal |
 | Review | At least once a year, or after a major incident, law change or business change |
 | Related documents | SBL01 Security Baseline, Risk Methodology, DRP, Incident Response Procedure |

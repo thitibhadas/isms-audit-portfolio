@@ -29,13 +29,13 @@ See [baseline-check-results.md](07-audit-report/baseline-check-results.md) — g
 ## Key results
 - **16 risks** assessed: 7 High, 8 Medium, 1 Low ([scoring rationale](03-risk/scoring-rationale.md)). Top risks: SQL injection and phishing of admin accounts (score 20).
 - **NIST CSF 2.0:** average maturity 1.3 → target 3.0 across 22 categories; Govern and Detect are the weakest functions.
-- **IS audit:** 7 findings (4 High, 3 Medium); automated baseline check passed 7 of 14 tests (50%).
+- **IS audit:** 8 findings (5 High, 3 Medium); automated baseline check passed 7 of 14 tests (50%).
 
 ## Skills demonstrated
-ISO 27001/27002:2022 · NIST CSF 2.0 · risk assessment (L×I) · IS audit (CISA) · DRP/BCP · PDPA · security baselines
+ISO 27001/27002:2022 · NIST CSF 2.0 · risk assessment (L×I) · IS audit (CISA job practice; not CISA-certified) · DRP/BCP · PDPA · security baselines
 
 ## How this was built
-I designed the scenario and scope, and reviewed and edited all documents. Drafting was assisted by an AI tool (Claude); all standards references were checked against ISO, NIST and Thai legal sources as of December 2026.
+I designed the scenario and scope, and reviewed and edited all documents. Drafting was assisted by an AI tool (Claude); standards and legal references were checked against ISO, NIST and Thai legal sources as of December 2026, using AI-assisted research that I reviewed.
 
 ## Author
 **Thitibhada Sukitkanaporn** · MSMIS student, Thammasat Business School · [LinkedIn](https://www.linkedin.com/in/thitibhada/)

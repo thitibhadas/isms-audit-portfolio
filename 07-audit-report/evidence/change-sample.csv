@@ -1,0 +1,26 @@
+sample_no,change_id,date,system,description,made_by,change_request,cab_approved,exception
+1,CHG-2026-001,2026-07-07,Web shop,Payment page text change,WebCo,None,No,Yes
+2,CHG-2026-012,2026-07-17,Web shop,Coupon engine update,SiamFresh Application team,CR-012,Yes,No
+3,CHG-2026-015,2026-07-18,Web shop,Promotion banner update,WebCo,CR-015,Yes,No
+4,CHG-2026-017,2026-07-26,Web shop,Payment page text change,WebCo,None,No,Yes
+5,CHG-2026-019,2026-08-05,Web shop,Promotion banner update,WebCo,CR-019,Yes,No
+6,CHG-2026-022,2026-08-10,Web shop,Library upgrade,WebCo,CR-022,Yes,No
+7,CHG-2026-027,2026-08-22,Web shop,Mobile API release,WebCo,CR-027,Yes,No
+8,CHG-2026-028,2026-09-03,Web shop,Mobile API release,WebCo,None,No,Yes
+9,CHG-2026-036,2026-09-07,Web shop,Delivery slot logic,WebCo,None,No,Yes
+10,CHG-2026-038,2026-09-07,Web shop,Checkout bug fix,WebCo,CR-038,Yes,No
+11,CHG-2026-044,2026-09-09,Web shop,Login page fix,WebCo,None,No,Yes
+12,CHG-2026-048,2026-09-10,Web shop,Promotion banner update,SiamFresh Application team,CR-048,Yes,No
+13,CHG-2026-050,2026-09-11,Web shop,Payment page text change,SiamFresh Application team,CR-050,Yes,No
+14,CHG-2026-051,2026-09-11,Web shop,Price rule update,WebCo,None,No,Yes
+15,CHG-2026-052,2026-09-19,Web shop,Checkout bug fix,SiamFresh Application team,CR-052,Yes,No
+16,CHG-2026-060,2026-09-21,Web shop,Search API change,WebCo,None,No,Yes
+17,CHG-2026-064,2026-10-07,Web shop,Price rule update,SiamFresh Application team,CR-064,Yes,No
+18,CHG-2026-067,2026-10-19,Web shop,Price rule update,SiamFresh Application team,CR-067,Yes,No
+19,CHG-2026-074,2026-10-22,Web shop,Delivery slot logic,SiamFresh Application team,CR-074,Yes,No
+20,CHG-2026-076,2026-10-25,Web shop,Payment page text change,WebCo,CR-076,Yes,No
+21,CHG-2026-077,2026-10-25,Web shop,Product page layout,WebCo,CR-077,Yes,No
+22,CHG-2026-089,2026-10-26,Web shop,Library upgrade,WebCo,CR-089,Yes,No
+23,CHG-2026-101,2026-11-03,Web shop,Search API change,SiamFresh Application team,CR-101,Yes,No
+24,CHG-2026-105,2026-11-13,Web shop,Login page fix,WebCo,None,No,Yes
+25,CHG-2026-111,2026-11-22,Web shop,Delivery slot logic,WebCo,None,No,Yes

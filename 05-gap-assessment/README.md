@@ -2,6 +2,8 @@
 
 Assessment of all **6 functions and 22 categories** of the NIST Cybersecurity Framework 2.0 (CSWP 29, February 2024). Data: [nist-csf2-gap.csv](nist-csf2-gap.csv).
 
+**Assessment date:** February 2026, before the P1.0 policy was approved (31 Mar 2026). The Current Profile therefore describes SiamFresh before its ISMS started.
+
 **Scoring:** each category is scored 1–4 using the CSF Tier names as a maturity scale: 1 Partial, 2 Risk Informed, 3 Repeatable, 4 Adaptive. (In CSF 2.0, Tiers describe an organisation's overall risk governance; using them per category is a common simplification for a gap assessment.) **Current Profile** = today, **Target Profile** = 12 months.
 
 ## Summary by function

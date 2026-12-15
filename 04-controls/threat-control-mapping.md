@@ -8,6 +8,7 @@ Every risk in the [risk register](../03-risk/risk-register.csv) has at least one
 | R01 | SQL injection | Detective | WAF alerts sent to SIEM | 8.16 | Net | IT Infra Manager |
 | R02 | Phishing / credential theft | Preventive | MFA for all admin and email accounts | 8.5 | OS | IT Infra Manager |
 | R02 | Phishing / credential theft | Preventive | Awareness training and quarterly phishing simulation | 6.3 | CIO | CISO |
+| R02 | Phishing / credential theft | Detective | SIEM alerts for unusual admin logins (new country or device, repeated MFA failures, login outside working hours) | 8.16 | OS | Security Analyst |
 | R03 | Ransomware | Preventive | EDR on all servers and laptops | 8.7 | OS | IT Infra Manager |
 | R03 | Ransomware | Corrective | Immutable offline backup; quarterly restore test | 8.13 | DB | IT Infra Manager |
 | R04 | Unapproved vendor change | Preventive | Change request with CAB approval | 8.32 | DC | Application Manager |

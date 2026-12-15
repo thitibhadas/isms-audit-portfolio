@@ -27,8 +27,3 @@ The policy says *what* must be protected; this baseline says *how systems must b
 
 ## Exceptions
 A system that cannot meet a requirement needs an approved exception under section 6 of P1.0: a compensating control, CISO approval and an expiry date (maximum 6 months).
-
-## Changes from the original sample template
-- Removed 90-day password expiry (NIST SP 800-63B-4 no longer recommends it).
-- Certificate validity changed from 379 days to ≤ 200 days.
-- GDPR references replaced with PDPA where relevant.

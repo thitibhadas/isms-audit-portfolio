@@ -3,6 +3,7 @@
 | Item | Value |
 |---|---|
 | Version | 1.0 |
+| Approved | CEO, 30 Jun 2026 (fictional) |
 | Owner | CIO (DRP lead); CISO (security incidents) |
 | Parent policy | P1.0 section 4.7 |
 | Standards used | ISO/IEC 27002:2022 controls 5.29, 5.30, 8.13, 8.14; ISO 22301:2019; NIST SP 800-34 Rev. 1 |
