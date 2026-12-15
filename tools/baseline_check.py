@@ -60,6 +60,14 @@ def bl06_logging(c):
     return ok, f"retention {lg['retention_days']} days, central log {'yes' if lg['central_log'] else 'no'}"
 
 
+def bl07_services(c):
+    s = c["services"]
+    bad = [x for x in s["running"] if x not in s["approved"]]
+    if bad:
+        return False, f"unapproved services running: {', '.join(bad)}"
+    return True, "only approved services running"
+
+
 RULES = [
     ("BL-01", "Passwords", "5.17", bl01_passwords),
     ("BL-02", "Admin MFA", "8.5", bl02_admin_mfa),
@@ -67,6 +75,7 @@ RULES = [
     ("BL-04", "Certificate validity", "8.24", bl04_certificate),
     ("BL-05", "Patching", "8.8", bl05_patching),
     ("BL-06", "Logging", "8.15", bl06_logging),
+    ("BL-07", "Unused services", "8.9", bl07_services),
 ]
 
 
